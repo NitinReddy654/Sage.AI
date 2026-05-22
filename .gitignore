@@ -1,0 +1,23 @@
+v1/backend/app/data/Imdb Movie Dataset.csv
+v2/backend/go/data/Imdb Movie Dataset.csv
+
+.DS_Store
+.env
+.env.local
+.env.*.local
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Generated runtime state
+v2/backend/go/logs/
+v2/backend/go/sage-ai-server
+v2/backend/go/data/chats/
+v2/backend/go/data/db/
+v2/backend/go/data/knowledge/
+v2/backend/go/data/training/
+v2/backend/python/*.log
+
+# Uploaded files are runtime data.
+v2/backend/go/data/uploads/*
